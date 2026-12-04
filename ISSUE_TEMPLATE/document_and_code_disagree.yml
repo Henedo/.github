@@ -1,0 +1,40 @@
+name: A document and the code disagree
+description: The whitepaper, a policy or a README says one thing, and Henedo does another.
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The whitepaper promises that when it and the code disagree, the code is right and the document is corrected. Thank you for helping us keep that promise. If the difference weakens someone's security, please email security@henedo.com instead of opening a public issue.
+  - type: dropdown
+    id: document
+    attributes:
+      label: Which document?
+      options:
+        - Security whitepaper
+        - Vulnerability disclosure policy
+        - A README in this organization
+        - A page on henedo.com
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where exactly?
+      placeholder: Section 7.2, "Proof of the key, without sending it"
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What the document says
+    validations:
+      required: true
+  - type: textarea
+    id: does
+    attributes:
+      label: What actually happens, and how you know
+      description: Steps, a code reference, or an observation of the live service.
+    validations:
+      required: true

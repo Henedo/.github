@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Henedo/security/blob/main/POLICY.md
+    about: Please report security issues privately to security@henedo.com or through the Security tab, never as a public issue.
+  - name: Help with your Henedo account
+    url: https://henedo.com/support/
+    about: Signing in, your vault, recovery, billing or something you were passed. Never post keys or personal details on GitHub.

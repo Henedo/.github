@@ -1,0 +1,15 @@
+name: Improvement
+description: An idea that would make the verifier, the readers or the documentation better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you improve?
+      description: The problem it solves matters more than the exact solution.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who would it help, and how?
